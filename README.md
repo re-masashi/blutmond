@@ -1,4 +1,4 @@
-a playground for me to experience with engine stuff and other low level stuff.
+a playground for me to get some experience with engine stuff and other low level stuff.
 
 ## why's it called blutmond?
 
